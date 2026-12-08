@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login & Sign Up</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+    <header class="animate__animated animate__bounceInDown">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="icon.png" alt="BA Logo">
+                <a href="index.html" class="logo">My portfolio</a>
+            </div>
+            <ul class="nav-links">
+                <a href="index.html">HOME</a>
+                <a href="about.html">ABOUT</a>
+                <a href="skill.html">SKILL</a>
+                <a href="project.html">PROJECTS</a>
+                <a href="contact.html">CONTACT</a>
+                <a href="login.html" class="nav-btn-red action">LOGIN</a>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <input type="radio" name="auth-tabs" id="tab-login" class="tab-input" checked>
+                <input type="radio" name="auth-tabs" id="tab-signup" class="tab-input">
+
+                <div class="card shadow-lg border-2 border-dark">
+                    <div class="card-header bg-danger border-bottom border-dark text-center p-3">
+                        <div class="d-flex justify-content-center gap-2">
+                            <label for="tab-login" class="btn btn-outline-light fw-bold btn-login">Log In</label>
+                            <label for="tab-signup" class="btn btn-outline-light fw-bold btn-signup">Sign Up</label>
+                        </div>
+                    </div>
+
+                    <div class="card-body p-4 bg-white">
+                        <div class="tab-panel login-form">
+                            <h3 class="text-center mb-4 text-danger fw-bold">Welcome Back</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="loginEmail" class="form-label fw-bold">Email Address</label>
+                                    <input type="email" class="form-control border-dark" id="loginEmail" placeholder="Enter your email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="loginPassword" class="form-label fw-bold">Password</label>
+                                    <input type="password" class="form-control border-dark" id="loginPassword" placeholder="Enter password" required>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input border-dark" id="rememberMe">
+                                    <label class="form-check-label" for="rememberMe">Remember me</label>
+                                </div>
+                                <button type="submit" class="btn btn-warning border-dark w-100 fw-bold py-2">Log In</button>
+                            </form>
+                        </div>
+
+                        <div class="tab-panel signup-form">
+                            <h3 class="text-center mb-4 text-danger fw-bold">Create New Account</h3>
+                            <form>
+                                <div class="mb-3">
+                                    <label for="signupName" class="form-label fw-bold">Full Name</label>
+                                    <input type="text" class="form-control border-dark" id="signupName" placeholder="Enter your full name" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="signupEmail" class="form-label fw-bold">Email Address</label>
+                                    <input type="email" class="form-control border-dark" id="signupEmail" placeholder="Enter your email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="signupPassword" class="form-label fw-bold">Password</label>
+                                    <input type="password" class="form-control border-dark" id="signupPassword" placeholder="Create a strong password" required>
+                                </div>
+                                <div class="mb-3 form-check">
+                                    <input type="checkbox" class="form-check-input border-dark" id="termsCheck" required>
+                                    <label class="form-check-label" for="termsCheck">I agree to the terms and conditions</label>
+                                </div>
+                                <button type="submit" class="btn btn-warning border-dark w-100 fw-bold py-2">Sign Up</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy 2026 <span>My Portfolio</span>.</p>
+    </footer>
+</body>
+
+</html>
